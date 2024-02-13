@@ -1,10 +1,7 @@
-Sveta, while not having distinct continents, is split into three major regions, in each of which the people and cultures look very different.
 
-### Ostrovy
-Ostrovy is an area of incredible seismic and glacial activity, rendering most of the land nothing but small islands. These isles are home to an unfathomable amount of people, so much so that many of them have not yet been found/contacted by “civilized” Sveta. Most technologies (like heavy weaponry or advanced building techniques) have not yet reached the area, and many of the native peoples still follow very shamanistic, very ritualistic folk faiths.
+### Kuyansk
+The Kuyansk Voivodeship is considered by many to be the Florida of Nazhemlya. The temperature rarely gets below 40 degrees (except for in the southern mountains). The region's namesake is the city of Kuyansk, a getaway for Nazhemlya's upper class. The Kuyansk resort is a main attraction for any visitor. Gambling and drugs are technically banned in Kuyansk, but the law is rarely enforced in the province. Kuyansk is inhabited by 78% Nazhemlyans, 12%, Teutons, and 10% Fetzhens. Kuyansk is part of the Nazhemlyan Riveira and Kuyansk Gubernaya.
+### Zapad
+Zapad is one of the largest Nazhemlyan Voivodeships. The capital of the Zapad is Wolinja (Voh-lee-nyuh). Wolinja is famous for its unique architecture and culture. Wolinja Opera house is the second largest theatre in Nazhemlya. Zapad is considered by many to be a dangerous province because of the ZRF (Zapad Revolutionary Federation), a violent mafia/terrorist group. The Voivodeship has more peaceful organizations attempting to gain independence, such as the solida-. Sorry, we are experiencing technical difficulties. The ethnic makeup of the Za- Krajina region is 64% Nazhemlyan, 35% Malonazhemlyan, and 1% Tatam. Krajina is part of the Wolinja Gubernaya and Western Reigon of Nazhemlya.
 
-### Vlaktes
-The central part of the planet, characterized by its diverse geography, intense winters, and hardy peoples. There isn’t much here but softwood, iron, copper, and dirt, so rich nations don’t really exist. War has been constant in Vlaktes for many millennia, but it’s starting to cool down as more alliances form and peoples develop.
-
-### Vychodi
-Vychodi is the Eastern side of the world, and is where many of the “major superpowers” of Sveta are. The land is fertile and flat, rich in metals and fish, allowing massive weaponry and food industries to spring up. There is also an abundance of hardwood in the south, which makes Terennos, the nation that encompasses almost all of southern Vychodi, very rich on lumber sales.
+### Azhuropole
